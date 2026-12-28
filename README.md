@@ -23,5 +23,3 @@ Four spec static ad creatives by Zeel Golakiya, a graphic designer, video editor
 
 ## Portfolio
 https://portfolio-xi-jade-16.vercel.app/
-
-AI-assisted static ad creatives — concept and layout by hand, refined in Photoshop/Canva
